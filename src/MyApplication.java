@@ -11,7 +11,6 @@ public class MyApplication {
         File file = new File("src/source");
         Scanner sc = new Scanner(file);
         sc.useLocale(Locale.US);
-        // numbers are separated by commas, spaces and new lines
         sc.useDelimiter("[,\\s]+");
 
         Shape shape = new Shape();
